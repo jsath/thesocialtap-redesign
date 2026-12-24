@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import CopyrightYear from "./copyright-year";
 
 const stats = [
   { number: "500K+", label: "Leads Generated", delay: "0s" },
@@ -461,7 +462,7 @@ export default function Home() {
                 hello@thesocialtap.org
               </a>
               <span>•</span>
-              <span>© 2024 The Social Tap</span>
+              <span>© <CopyrightYear /> The Social Tap</span>
             </div>
           </div>
         </div>
